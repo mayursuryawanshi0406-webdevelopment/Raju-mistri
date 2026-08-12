@@ -30,7 +30,7 @@ body {
 
     color: white;
 }
-.spotify-player {
+/* .spotify-player {
     position: absolute;
     left: 5%;
     right: 5%;
@@ -45,7 +45,7 @@ body {
 .spotify-player iframe {
     display: block;
     border: none;
-}
+} */
 
 
 /* ---------------- TOP ---------------- */
