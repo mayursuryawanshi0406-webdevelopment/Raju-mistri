@@ -30,6 +30,22 @@ body {
 
     color: white;
 }
+.spotify-player {
+    position: absolute;
+    left: 5%;
+    right: 5%;
+    bottom: 5%;
+
+    border-radius: 20px;
+    overflow: hidden;
+
+    z-index: 10;
+}
+
+.spotify-player iframe {
+    display: block;
+    border: none;
+}
 
 
 /* ---------------- TOP ---------------- */
