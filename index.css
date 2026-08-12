@@ -1,0 +1,349 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+
+    font-family: Arial, sans-serif;
+
+    background: #111;
+}
+
+.page {
+    width: 100%;
+    height: 100vh;
+
+    position: relative;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.05),
+            rgba(0, 0, 0, 0.15)),
+        url("mistri.jpeg");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+}
+
+
+/* ---------------- TOP ---------------- */
+
+.top-info {
+    position: absolute;
+
+    top: 8%;
+    left: 5%;
+    right: 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.time {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.dot {
+    width: 18px;
+    height: 18px;
+
+    background: #00ff66;
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 15px #00ff66;
+}
+
+.icons {
+    display: flex;
+    gap: 25px;
+
+    font-size: 25px;
+}
+
+
+/* ---------------- TITLE ---------------- */
+
+.title {
+    position: absolute;
+
+    top: 30%;
+    width: 100%;
+
+    text-align: center;
+}
+
+.title h1 {
+    font-family: "Noto Sans Devanagari", Arial, sans-serif;
+
+    font-size: clamp(70px, 18vw, 150px);
+
+    line-height: 0.95;
+
+    color: white;
+
+    font-weight: 900;
+
+    text-shadow:
+        2px 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+
+/* ---------------- MUSIC PLAYER ---------------- */
+
+.music-player {
+
+    position: absolute;
+
+    left: 6%;
+    right: 6%;
+    bottom: 6%;
+
+    min-height: 190px;
+
+    padding: 25px;
+
+    display: grid;
+
+    grid-template-columns: 110px 1fr;
+
+    gap: 20px;
+
+    border-radius: 30px;
+
+    background: rgba(40, 40, 40, 0.55);
+
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Album */
+
+.album {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.record {
+
+    width: 95px;
+    height: 95px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(circle,
+            #111 0 8%,
+            #ff3b30 9% 35%,
+            #ff7b00 36% 60%,
+            #ff2222 61%);
+
+    border: 2px solid rgba(255, 255, 255, 0.2);
+
+    box-shadow:
+        0 0 20px rgba(255, 80, 0, 0.5);
+
+    animation: spin 5s linear infinite;
+
+    animation-play-state: paused;
+}
+
+.record.playing {
+    animation-play-state: running;
+}
+
+
+/* Song information */
+
+.song-info {
+    min-width: 0;
+}
+
+.song-name {
+    font-size: 22px;
+    font-weight: bold;
+
+    margin-bottom: 5px;
+}
+
+.artist {
+    font-size: 17px;
+    color: #ddd;
+}
+
+.progress-container {
+
+    width: 100%;
+
+    height: 5px;
+
+    margin-top: 20px;
+
+    background: rgba(255, 255, 255, 0.3);
+
+    border-radius: 10px;
+}
+
+.progress {
+
+    width: 0%;
+
+    height: 100%;
+
+    background: white;
+
+    border-radius: 10px;
+}
+
+.duration {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-top: 5px;
+
+    font-size: 13px;
+
+    color: #ddd;
+}
+
+
+/* Controls */
+
+.controls {
+
+    grid-column: 1 / -1;
+
+    display: flex;
+
+    justify-content: space-around;
+
+    align-items: center;
+}
+
+.controls button {
+
+    width: 45px;
+    height: 45px;
+
+    border: none;
+
+    background: transparent;
+
+    color: white;
+
+    font-size: 25px;
+
+    cursor: pointer;
+}
+
+.controls button:hover {
+    transform: scale(1.15);
+}
+
+#play {
+
+    width: 65px;
+    height: 65px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.75);
+
+    color: #222;
+
+    font-size: 25px;
+}
+
+
+/* Animation */
+
+@keyframes spin {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .top-info {
+        top: 6%;
+    }
+
+    .time {
+        font-size: 18px;
+    }
+
+    .status {
+        font-size: 15px;
+    }
+
+    .dot {
+        width: 12px;
+        height: 12px;
+    }
+
+    .icons {
+        font-size: 20px;
+    }
+
+    .title {
+        top: 30%;
+    }
+
+    .music-player {
+        bottom: 5%;
+
+        padding: 20px;
+
+        min-height: 175px;
+
+        border-radius: 25px;
+    }
+
+    .album {
+        display: none;
+    }
+
+    .song-info {
+        grid-column: 1 / -1;
+    }
+
+    .controls {
+        grid-column: 1 / -1;
+    }
+
+}

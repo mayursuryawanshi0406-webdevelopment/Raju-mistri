@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>राजू मिस्त्री</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <main class="page">
+
+        <!-- Top information -->
+        <div class="top-info">
+
+            <div class="time" id="time">
+                09:40 am
+            </div>
+
+            <div class="status">
+                <span class="dot"></span>
+                <span>30 मज़दूरों के संग</span>
+            </div>
+
+            <div class="icons">
+                <span>◉</span>
+                <span>▶</span>
+            </div>
+
+        </div>
+
+
+        <!-- Main title -->
+        <div class="title">
+            <h1>राजू</h1>
+            <h1>मिस्त्री</h1>
+        </div>
+
+
+        <!-- Music player -->
+        <div class="music-player">
+
+            <div class="album">
+                <div class="record"></div>
+            </div>
+
+            <div class="song-info">
+
+                <div class="song-name">
+                    OODHNI
+                </div>
+
+                <div class="artist">
+                    Udit Narayan
+                </div>
+
+                <div class="progress-container">
+                    <div class="progress"></div>
+                </div>
+
+                <div class="duration">
+                    <span id="currentTime">0:00</span>
+                    <span id="totalTime">0:00</span>
+                </div>
+
+            </div>
+
+            <div class="controls">
+
+                <button id="shuffle">🔀</button>
+
+                <button id="previous">⏮</button>
+
+                <button id="play">
+                    ▶
+                </button>
+
+                <button id="next">⏭</button>
+
+                <button id="playlist">☷</button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <audio id="song" src="song.mp3"></audio>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
